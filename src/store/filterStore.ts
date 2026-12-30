@@ -1,7 +1,7 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { create } from 'zustand';
 import { createJSONStorage, persist } from 'zustand/middleware';
-import { ALL_CATEGORY } from '../data/Sessions';
+import { ALL_CATEGORY } from '../data/sessions';
 interface FilterState {
   searchQuery: string; category: string;
   setSearchQuery: (query: string) => void; setCategory: (category: string) => void; resetFilters: () => void;

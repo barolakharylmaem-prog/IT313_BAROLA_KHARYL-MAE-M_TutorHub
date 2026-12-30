@@ -1,5 +1,5 @@
 import { FlatList, Pressable, StyleSheet, Text } from 'react-native';
-import { ALL_CATEGORY, CATEGORIES } from '../data/Sessions';
+import { ALL_CATEGORY, CATEGORIES } from '../data/sessions';
 import { colors, radius, spacing } from '../Theme';
 
 interface Props {

@@ -1,6 +1,6 @@
 import { useQuery } from '@tanstack/react-query';
 import { useMemo } from 'react';
-import { ALL_CATEGORY } from '../data/Sessions';
+import { ALL_CATEGORY } from '../data/sessions';
 import { sessionService } from '../services/sessionService';
 import { useFilterStore } from '../store/filterStore';
 import type { TutoringSession } from '../types';

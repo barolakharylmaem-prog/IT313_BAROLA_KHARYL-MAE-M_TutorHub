@@ -8,7 +8,7 @@ import { CategoryFilter } from '../components/CategoryFilter';
 import { SearchBar } from '../components/SearchBar';
 import { SessionCard } from '../components/SessionCard';
 import { EmptyState, ErrorState, LoadingState } from '../components/StateViews';
-import { ALL_CATEGORY } from '../data/Sessions';
+import { ALL_CATEGORY } from '../data/sessions';
 import { useBookings } from '../hooks/useBooking';
 import { filterSessions, useSessions } from '../hooks/useSession';
 import type { MainTabParamList, SessionsStackParamList } from '../navigation/types';

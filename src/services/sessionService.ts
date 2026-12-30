@@ -1,4 +1,4 @@
-import { SAMPLE_SESSIONS } from '../data/Sessions';
+import { SAMPLE_SESSIONS } from '../data/sessions';
 import type { Booking, Category, TutoringSession } from '../types';
 import { getJSON, STORAGE_KEYS } from './storage';
 import { supabase } from './supabase';
